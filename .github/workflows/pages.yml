@@ -27,19 +27,17 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Check out public website
+      - name: Check out Pages redirect
         uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Prepare public website files
+      - name: Prepare redirect page
         run: |
-          mkdir -p _site/assets/fonts
-          cp website/index.html website/thanks.html website/styles.css website/pilot-form.js website/demo-video.js website/page-motion.js website/theme.js _site/
-          cp website/assets/pufibara.webp website/assets/pufibara-dark.webp website/assets/pufibara-640.webp website/assets/pufibara-dark-640.webp website/assets/mascot-topper.svg _site/assets/
-          cp website/assets/fonts/Montserrat-Latin.woff2 website/assets/fonts/OFL-Montserrat.txt _site/assets/fonts/
-      - name: Upload public website only
+          mkdir -p _site
+          cp website/redirect.html _site/index.html
+      - name: Upload redirect page
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
