@@ -1,72 +1,80 @@
+<div align="center">
+
 # Pufibara
 
-<h3 align="center">AI Agent for Physical Systems Modeling and Simulation</h3>
-<p align="center">Currently focused on Modelica workflows</p>
-<p align="center"><a href="https://www.pufibara.com/">https://www.pufibara.com/</a></p>
+### Your AI Engineering Agent for<br>Modeling & Simulating Physical Systems
 
-<p align="center">
-  <a href="https://github.com/wangzizhe/Pufibara/actions/workflows/ci.yml" style="text-decoration:none;"><img src="https://github.com/wangzizhe/Pufibara/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;
-  <a href="https://github.com/wangzizhe/Pufibara/releases" style="text-decoration:none;"><img src="https://img.shields.io/github/release/wangzizhe/Pufibara.svg?include_prereleases" alt="Release" /></a>&nbsp;
-  <a href="LICENSE" style="text-decoration:none;"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License" /></a>&nbsp;
-  <a href="https://www.python.org/" style="text-decoration:none;"><img src="https://img.shields.io/badge/python-%3E%3D3.10-3776AB.svg" alt="Python >= 3.10" /></a>
-</p>
-<p align="center">
-  <img src="docs/assets/pufibara.png" alt="Pufibara — AI Agent for Physical Systems Modeling" width="480" />
-</p>
+<https://www.pufibara.com>
 
-<h3 align="center">Pufibara outperforms Claude Code on the Modelica Agent Workflow Benchmark</h3>
-<p align="center">Higher pass rate &nbsp;·&nbsp; Fewer tokens &nbsp;·&nbsp; Faster runtime</p>
+<img src="docs/assets/pufibara.png" alt="Pufibara — AI Agent for Physical Systems Modeling" width="300" />
 
----
+### Pufibara outperforms Claude Code on the<br>Modelica Agent Workflow Benchmark
 
-<h4 align="center">👀 Something is Brewing 👀</h4>
+Higher pass rate &nbsp;·&nbsp; Fewer tokens &nbsp;·&nbsp; Faster runtime
 
-<p align="center">Currently busy turning Pufibara into its first usable version, and having a lot of fun along the way :)</p>
-<p align="center">Want to be among the first? <a href="https://www.pufibara.com/#pilot"><strong>Get Early Access →</strong></a></p>
-<p align="center">We’ll invite you when it’s ready.</p>
-
-## Agentic Modelica Workflow Benchmark
+<details>
+<summary>View detailed benchmark results</summary>
 
 *Benchmark snapshot as of August 17, 2026.*
 
-Benchmark protocol and public demo tasks are available in the [Modelica Agent Workflow Benchmark](https://github.com/wangzizhe/modelica-agent-workflow-benchmark).
+See the [Modelica Agent Workflow Benchmark](https://github.com/wangzizhe/modelica-agent-workflow-benchmark) for details.
 
-Each comparison uses the same backend model for Pufibara and Claude Code.
+Each comparison uses the same LLM.
 
 The benchmark covers three Modelica workflow families:
 
-| Workflow | Task | Validation |
-| :--- | :--- | :--- |
-| Repair | Fix a broken model | Check + simulation |
-| Generation | Build a model from a task brief | Check + simulation + behavioral validation |
-| Tuning | Calibrate model parameters | Check + simulation + held-out validation |
+<table align="center">
+<thead>
+  <tr><th>Workflow</th><th>Task</th><th>Validation</th></tr>
+</thead>
+<tbody>
+  <tr><td>Repair</td><td>Fix a broken model</td><td>Check + simulation</td></tr>
+  <tr><td>Generation</td><td>Build a model from a task brief</td><td>Check + simulation + behavioral validation</td></tr>
+  <tr><td>Tuning</td><td>Calibrate model parameters</td><td>Check + simulation + held-out validation</td></tr>
+</tbody>
+</table>
 
 ### Backend: DeepSeek v4 Flash
 
 #### Model Repair
 
-| Agent | Total | Easy | Medium | Hard | Pass rate | Tokens | Runtime |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Pufibara** | **130/132** | 21/21 | 56/56 | 53/55 | **98.48%** | **39.8M** | **4.07h** |
-| Claude Code | 124/132 | 21/21 | 56/56 | 47/55 | 93.94% | 227M | 9.78h |
+<table align="center">
+<thead>
+  <tr><th>Agent</th><th>Total</th><th>Easy</th><th>Medium</th><th>Hard</th><th>Pass rate</th><th>Tokens</th><th>Runtime</th></tr>
+</thead>
+<tbody>
+  <tr><td><strong>Pufibara</strong></td><td><strong>130/132</strong></td><td>21/21</td><td>56/56</td><td>53/55</td><td><strong>98.48%</strong></td><td><strong>39.8M</strong></td><td><strong>4.07h</strong></td></tr>
+  <tr><td>Claude Code</td><td>124/132</td><td>21/21</td><td>56/56</td><td>47/55</td><td>93.94%</td><td>227M</td><td>9.78h</td></tr>
+</tbody>
+</table>
 
 Pufibara vs Claude Code: **Pass rate ↑ 4.8% · Tokens ↓ 82.5% · Runtime ↓ 58.4%**
 
 #### Model Generation
 
-| Agent | Total | Easy | Medium | Hard | Pass rate | Tokens | Runtime |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Pufibara** | **35/50** | 2/2 | 10/10 | 23/38 | **70.00%** | **17.0M** | **2.34h** |
-| Claude Code | 27/50 | 2/2 | 10/10 | 15/38 | 54.00% | 81.1M | 2.49h |
+<table align="center">
+<thead>
+  <tr><th>Agent</th><th>Total</th><th>Easy</th><th>Medium</th><th>Hard</th><th>Pass rate</th><th>Tokens</th><th>Runtime</th></tr>
+</thead>
+<tbody>
+  <tr><td><strong>Pufibara</strong></td><td><strong>35/50</strong></td><td>2/2</td><td>10/10</td><td>23/38</td><td><strong>70.00%</strong></td><td><strong>17.0M</strong></td><td><strong>2.34h</strong></td></tr>
+  <tr><td>Claude Code</td><td>27/50</td><td>2/2</td><td>10/10</td><td>15/38</td><td>54.00%</td><td>81.1M</td><td>2.49h</td></tr>
+</tbody>
+</table>
 
 Pufibara vs Claude Code: **Pass rate ↑ 29.6% · Tokens ↓ 79.0% · Runtime ↓ 6.1%**
 
 #### Model Tuning
 
-| Agent | Total | Easy | Medium | Hard | Pass rate | Tokens | Runtime |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Pufibara** | **37/50** | 4/4 | 24/24 | 9/22 | **74.00%** | **22.9M** | **3.56h** |
-| Claude Code | 34/50 | 4/4 | 23/24 | 7/22 | 68.00% | 111.6M | 6.96h |
+<table align="center">
+<thead>
+  <tr><th>Agent</th><th>Total</th><th>Easy</th><th>Medium</th><th>Hard</th><th>Pass rate</th><th>Tokens</th><th>Runtime</th></tr>
+</thead>
+<tbody>
+  <tr><td><strong>Pufibara</strong></td><td><strong>37/50</strong></td><td>4/4</td><td>24/24</td><td>9/22</td><td><strong>74.00%</strong></td><td><strong>22.9M</strong></td><td><strong>3.56h</strong></td></tr>
+  <tr><td>Claude Code</td><td>34/50</td><td>4/4</td><td>23/24</td><td>7/22</td><td>68.00%</td><td>111.6M</td><td>6.96h</td></tr>
+</tbody>
+</table>
 
 Pufibara vs Claude Code: **Pass rate ↑ 8.8% · Tokens ↓ 79.5% · Runtime ↓ 48.8%**
 
@@ -74,51 +82,51 @@ Pufibara vs Claude Code: **Pass rate ↑ 8.8% · Tokens ↓ 79.5% · Runtime ↓
 
 #### Model Repair
 
-| Agent | Total | Easy | Medium | Hard | Pass rate | Tokens | Runtime |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Pufibara** | **131/132** | 21/21 | 56/56 | 54/55 | **99.24%** | **36.2M** | **3.68h** |
-| Claude Code | 125/132 | 21/21 | 56/56 | 48/55 | 94.70% | 177.7M | 8.76h |
+<table align="center">
+<thead>
+  <tr><th>Agent</th><th>Total</th><th>Easy</th><th>Medium</th><th>Hard</th><th>Pass rate</th><th>Tokens</th><th>Runtime</th></tr>
+</thead>
+<tbody>
+  <tr><td><strong>Pufibara</strong></td><td><strong>131/132</strong></td><td>21/21</td><td>56/56</td><td>54/55</td><td><strong>99.24%</strong></td><td><strong>36.2M</strong></td><td><strong>3.68h</strong></td></tr>
+  <tr><td>Claude Code</td><td>125/132</td><td>21/21</td><td>56/56</td><td>48/55</td><td>94.70%</td><td>177.7M</td><td>8.76h</td></tr>
+</tbody>
+</table>
 
 Pufibara vs Claude Code: **Pass rate ↑ 4.8% · Tokens ↓ 79.6% · Runtime ↓ 58.1%**
 
 #### Model Generation
 
-| Agent | Total | Easy | Medium | Hard | Pass rate | Tokens | Runtime |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Pufibara** | **32/50** | 2/2 | 10/10 | 20/38 | **64.00%** | **13.6M** | **2.73h** |
-| Claude Code | 26/50 | 2/2 | 10/10 | 14/38 | 52.00% | 77.1M | 2.91h |
+<table align="center">
+<thead>
+  <tr><th>Agent</th><th>Total</th><th>Easy</th><th>Medium</th><th>Hard</th><th>Pass rate</th><th>Tokens</th><th>Runtime</th></tr>
+</thead>
+<tbody>
+  <tr><td><strong>Pufibara</strong></td><td><strong>32/50</strong></td><td>2/2</td><td>10/10</td><td>20/38</td><td><strong>64.00%</strong></td><td><strong>13.6M</strong></td><td><strong>2.73h</strong></td></tr>
+  <tr><td>Claude Code</td><td>26/50</td><td>2/2</td><td>10/10</td><td>14/38</td><td>52.00%</td><td>77.1M</td><td>2.91h</td></tr>
+</tbody>
+</table>
 
 Pufibara vs Claude Code: **Pass rate ↑ 23.1% · Tokens ↓ 82.4% · Runtime ↓ 6.3%**
 
 #### Model Tuning
 
-| Agent | Total | Easy | Medium | Hard | Pass rate | Tokens | Runtime |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Pufibara** | **39/50** | 4/4 | 24/24 | 11/22 | **78.00%** | **20.5M** | **3.17h** |
-| Claude Code | 36/50 | 4/4 | 24/24 | 8/22 | 72.00% | 86.7M | 6.15h |
+<table align="center">
+<thead>
+  <tr><th>Agent</th><th>Total</th><th>Easy</th><th>Medium</th><th>Hard</th><th>Pass rate</th><th>Tokens</th><th>Runtime</th></tr>
+</thead>
+<tbody>
+  <tr><td><strong>Pufibara</strong></td><td><strong>39/50</strong></td><td>4/4</td><td>24/24</td><td>11/22</td><td><strong>78.00%</strong></td><td><strong>20.5M</strong></td><td><strong>3.17h</strong></td></tr>
+  <tr><td>Claude Code</td><td>36/50</td><td>4/4</td><td>24/24</td><td>8/22</td><td>72.00%</td><td>86.7M</td><td>6.15h</td></tr>
+</tbody>
+</table>
 
 Pufibara vs Claude Code: **Pass rate ↑ 8.3% · Tokens ↓ 76.4% · Runtime ↓ 48.4%**
 
-*Metrics use relative pass-rate improvement, matched logical-token accounting, and sequential runtime excluding infrastructure-only attempts.*
+Pufibara achieved a **90%–93% prompt-cache hit rate** across these benchmark runs.
 
-Across these benchmark runs, Pufibara's prompt-cache management achieved a **90%–93% cache hit rate**, enabling efficient context reuse across long-running Modelica workflows.
-
-<p align="center">
-  <img src="docs/assets/pufibara-teaching.png" alt="Pufibara explaining physical-system models" width="480" />
-</p>
-
-## Repository Scope
-
-This repository contains the publicly released components of Pufibara, including documentation and selected reusable tooling. It represents the public-facing layer of the project rather than the complete system. The broader engineering and research stack is maintained privately.
+</details>
 
 ## Citation
 https://arxiv.org/abs/2608.23653
-```
-@article{wang2026pufibara,
-  title   = {Beyond Executable Models: The Pufibara Agent Harness and the Modelica Agent Workflow Benchmark for Physical System Modeling},
-  author  = {Wang, Zizhe},
-  journal = {arXiv preprint arXiv:2608.23653},
-  year    = {2026},
-  url     = {https://arxiv.org/abs/2608.23653}
-}
-```
+
+</div>
