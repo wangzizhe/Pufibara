@@ -2,7 +2,7 @@
 
 <h3 align="center">AI Agent for Physical Systems Modeling and Simulation</h3>
 <p align="center">Currently focused on Modelica workflows</p>
-<p align="center"><a href="https://wangzizhe.github.io/Pufibara">https://wangzizhe.github.io/Pufibara</a></p>
+<p align="center"><a href="https://www.pufibara.com/">https://www.pufibara.com/</a></p>
 
 <p align="center">
   <a href="https://github.com/wangzizhe/Pufibara/actions/workflows/ci.yml" style="text-decoration:none;"><img src="https://github.com/wangzizhe/Pufibara/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>&nbsp;
@@ -22,7 +22,7 @@
 <h4 align="center">👀 Something is Brewing 👀</h4>
 
 <p align="center">Currently busy turning Pufibara into its first usable version, and having a lot of fun along the way :)</p>
-<p align="center">Want to be among the first? <a href="https://wangzizhe.github.io/Pufibara/#pilot"><strong>Get Early Access →</strong></a></p>
+<p align="center">Want to be among the first? <a href="https://www.pufibara.com/#pilot"><strong>Get Early Access →</strong></a></p>
 <p align="center">We’ll invite you when it’s ready.</p>
 
 ## Agentic Modelica Workflow Benchmark
