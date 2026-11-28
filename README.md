@@ -126,7 +126,7 @@ Pufibara achieved a **90%–93% prompt-cache hit rate** across these benchmark r
 
 </details>
 
-## Citation
+### Citation
 https://arxiv.org/abs/2608.23653
 
 </div>
