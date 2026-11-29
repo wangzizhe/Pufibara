@@ -2,7 +2,7 @@
 
 # Pufibara
 
-### AI Engineering Agent for<br>Physical Systems Modeling and Simulation
+### Your AI engineering agent<br>Runs on your own computer
 
 <https://www.pufibara.com>
 
