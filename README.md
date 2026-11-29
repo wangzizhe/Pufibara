@@ -2,7 +2,7 @@
 
 # Pufibara
 
-### Your AI Engineering Agent for<br>Modeling & Simulating Physical Systems
+### AI Engineering Agent for<br>Physical Systems Modeling and Simulation
 
 <https://www.pufibara.com>
 
@@ -127,6 +127,8 @@ Pufibara achieved a **90%–93% prompt-cache hit rate** across these benchmark r
 </details>
 
 ### Citation
+Beyond Executable Models:<br>The Pufibara Agent Harness and<br>the Modelica Agent Workflow Benchmark<br>for Physical System Modeling
+
 https://arxiv.org/abs/2608.23653
 
 </div>
