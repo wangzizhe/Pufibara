@@ -2,7 +2,7 @@
 
 # Pufibara
 
-### Your AI engineering agent<br>Runs on your own computer
+### Your engineering agent,<br>runs on your computer.
 
 <https://www.pufibara.com>
 
